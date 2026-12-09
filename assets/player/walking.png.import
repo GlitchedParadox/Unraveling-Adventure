@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chm413tnbmk2x"
-path="res://.godot/imported/right-walking.png-0055dcfdacb8db01d376f629005b9664.ctex"
+uid="uid://76khcab5xxky"
+path="res://.godot/imported/walking.png-210c279fb56e382a6b74d81f29829028.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/right-walking.png"
-dest_files=["res://.godot/imported/right-walking.png-0055dcfdacb8db01d376f629005b9664.ctex"]
+source_file="res://assets/player/walking.png"
+dest_files=["res://.godot/imported/walking.png-210c279fb56e382a6b74d81f29829028.ctex"]
 
 [params]
 
