@@ -140,8 +140,14 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_hwi3f"]
+radius = 6.0
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1351101073]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1483647190]
 sprite_frames = SubResource("SpriteFrames_hwi3f")
 animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1455661826]
+shape = SubResource("CircleShape2D_hwi3f")
